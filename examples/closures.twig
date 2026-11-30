@@ -1,0 +1,3 @@
+(let make-adder (fn offset (fn value (+ offset value)))
+  (let add-seven (make-adder 7)
+    (let offset 100 (add-seven 35))))
